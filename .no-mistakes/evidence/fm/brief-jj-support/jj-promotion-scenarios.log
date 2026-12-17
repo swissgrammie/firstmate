@@ -1,3 +1,7 @@
-/dev/fd/63: line 18: /dev/fd/lib.sh: No such file or directory
-ok - fm-spawn/fm-promote: authorized intent preserves exact words and refuses operator-address lines
-ok - fm-spawn: every legacy worker receives scoped role instructions without changing project or primary instructions
+Source commit: 4065fec6fc9b6dc6dd54dd8061ef1862e68a9c20
+Jujutsu: 0.41.0
+Method: complete existing test suite, with observation-only printf statements after assertions.
+EVIDENCE promotion real jj expected=<fm/promote-jj-a1> actual=<fm/promote-jj-a1> worker-tool-check=present
+EVIDENCE promotion real jj expected=<topic/$HOTFIX-promote-jj-a1> actual=<topic/$HOTFIX-promote-jj-a1> worker-tool-check=present
+EVIDENCE git promotion branch=<git checkout -b fm/promote-git-a1 --> jj-command=absent
+Complete suite exit status: 0

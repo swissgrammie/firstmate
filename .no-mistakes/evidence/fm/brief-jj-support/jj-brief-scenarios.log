@@ -1,5 +1,7 @@
-/dev/fd/63: line 19: /dev/fd/lib.sh: No such file or directory
-ok - fm-brief: scaffolds leave the worker role scope to the launch boundary and keep the secondmate contract
-ok - fm-brief.sh: jj registry token selects the jj branch step through FM_DATA_OVERRIDE
-ok - fm-brief.sh: jj token without jj/jjhouse tooling refuses the scaffold instead of a git fallback
-ok - fm-brief.sh: jj scan reads only the documented registry line format
+Source commit: 4065fec6fc9b6dc6dd54dd8061ef1862e68a9c20
+Jujutsu: 0.41.0
+Method: complete existing test suite, with observation-only printf statements after assertions.
+EVIDENCE brief real jj expected=<topic/$HOTFIX-brief-jj-a9> actual=<topic/$HOTFIX-brief-jj-a9>
+EVIDENCE brief real jj expected=<fm/brief-jj-c9> actual=<fm/brief-jj-c9>
+EVIDENCE missing tools exit=<1> no-brief=yes message=<error: jj-proj is registered jj-managed in data/projects.md but jj/jjhouse is not on PATH; a jj-managed project forbids raw git writes, so there is no branch step this host can run - provision jjhouse here or remove the jj token, then re-scaffold>
+Complete suite exit status: 0
